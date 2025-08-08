@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mineSweeperGame/static/css/main.e6c13ad2.css",
+    "main.js": "/mineSweeperGame/static/js/main.a009609a.js",
+    "static/js/453.444a2295.chunk.js": "/mineSweeperGame/static/js/453.444a2295.chunk.js",
+    "index.html": "/mineSweeperGame/index.html",
+    "main.e6c13ad2.css.map": "/mineSweeperGame/static/css/main.e6c13ad2.css.map",
+    "main.a009609a.js.map": "/mineSweeperGame/static/js/main.a009609a.js.map",
+    "453.444a2295.chunk.js.map": "/mineSweeperGame/static/js/453.444a2295.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a009609a.js"
+  ]
+}
